@@ -80,7 +80,7 @@ Pinhan Fu<sup>†</sup>, Xianda Guo<sup>†‡</sup>, **Qian Zhou**<sup>†</sup
 [Improving the Generalization of Gait Recognition with Limited Datasets](https://ieeexplore.ieee.org/document/11664346)
 
 **Qian Zhou<sup>†</sup>**, Xianda Guo<sup>†</sup>, Jilong Wang, Chuanfu Shen, Zhongyuan Wang\*, Zhen Han, Qin Zou, Shiqi Yu. 
-**<font color=blue>IEEE TMM </font>** \| [[**Paper**]](https://ieeexplore.ieee.org/document/11664346) [[**arXiv**]](https://arxiv.org/abs/2505.15176) 
+**<font color=blue>IEEE TMM </font>** \| [[**Paper**]](https://ieeexplore.ieee.org/document/11664346) 
 </div>
 </div>
 
